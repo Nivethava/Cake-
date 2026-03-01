@@ -1,0 +1,36 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(117, 140, 217);
+    padding: 10px 30px;
+    margin: 0px;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+}
+
+.layout {
+display: flex;
+justify-content: center;
+margin: 10px;
+}
+
+.links {
+display: flex;
+flex-direction: column;
+margin: 10px;
+}
+
+.links section {
+display: flex;
+flex-direction: column;
+margin: 10px;
+}
+
+.rechts img {
+width: 400px;   /* maak groter of kleiner naar wens */
+height: auto;
+}
+
